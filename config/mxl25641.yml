@@ -1,0 +1,8 @@
+---
+description: This is the configuration for project MxL25641(OSPv2)
+
+sdk:
+  version: prplware-v4.1.0
+  strip: 1
+  overlay: |
+    maxlinear
